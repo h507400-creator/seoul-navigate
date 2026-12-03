@@ -184,7 +184,7 @@ def stat(p, key=None):
         return al / tot * 100
     return sum(G[x][y][key] * G[x][y]["length"] for x, y in pair) / tot
 
-REL = 0.5     # 선호 대비 골목 페널티 비율 (0.3 ~ 1.0으로 비교)
+REL = 0.2     # 선호 대비 골목 페널티 비율 (0.3 ~ 1.0으로 비교)
 
 def route_w(a, b, pref, aw):
     k = sum(pref.values()) if pref else 0.0
